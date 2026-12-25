@@ -1,0 +1,12 @@
+{
+  "rows": 7517,
+  "columns": 60,
+  "first": "2010-03-21",
+  "last": "2026-12-12",
+  "inputs": {
+    "ufc_prefight.csv": "aa6a207883403d398a705183de580f4b306a61ba9b6fabb74304d3c2141da563",
+    "ufc_odds.csv": "0a789d6d895fb43dbfae25776eca682264519e30986a2fb92c504f0e5c0066ff",
+    "ufc_labels.csv": "00165c56b61d466700a12c55e5d538bbdef7f848453a2be78bdd9395137c3f3e"
+  },
+  "features_sha256": "c8cbc2512d53244794627f4fa96bcf6b91bb73b65a67ba138a97735139fc0d3c"
+}
