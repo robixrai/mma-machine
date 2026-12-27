@@ -1,0 +1,25 @@
+﻿bout_id,reviewed_at,reason,notes
+135760b07e1fb79b,2026-12-26T14:55:53,manual_review,Done
+7c2a02b5ea169b54,2026-12-26T15:26:43,manual_closing_edit,bestfightodds
+06c124a55f77a7a5,2026-12-26T15:33:37,manual_closing_edit,bestfightodds
+e6d4fdad2b3422d1,2026-12-26T16:39:36,manual_closing_edit,bestfightodds
+71b81d8199a0fa19,2026-12-26T16:59:22,manual_closing_edit,bestfightodds
+ca7fd237c16cec84,2026-12-26T17:46:25,manual_closing_edit,bestfightodds
+8cd583f6d10692bc,2026-12-26T19:21:48,manual_closing_edit,bestfightodds
+4a0db214d9721d6e,2026-12-26T22:28:50,manual_closing_edit,"range A -175/+340, B -440/+150 | bestfightodds"
+d988760df61f027c,2026-12-26T22:31:58,manual_closing_edit,"range A -220/-225, B +180/+180 | bestfightodds"
+3a8baa48c9b30d47,2026-12-26T23:06:24,manual_closing_edit,"range A -170/-150, B +140/+140 | bestfightodds"
+62389e8fb68f93a4,2026-12-26T23:13:54,manual_review,done
+eb9f9f61507497a5,2026-12-26T23:16:58,manual_closing_edit,"range A +105/+475, B -1000/-125 | bestfightodds"
+0f9e7d0d04e24b74,2026-12-26T23:18:34,manual_review,done
+3d95b4f94ccffa96,2026-12-26T23:21:16,manual_review,done
+0669231ebe3dd560,2026-12-26T23:24:09,manual_closing_edit,"range A -450/-345, B +260/+350 | bestfightodds"
+1ed8776f978a0155,2026-12-26T23:27:51,manual_review,done
+559031e51ced0b53,2026-12-26T23:32:04,manual_review,done
+fdb9d29cf0edc16a,2026-12-26T23:53:30,manual_closing_edit,"range A -455/-400, B +300/+350 | bestfightodds"
+947ea1122c04ba18,2026-12-27T00:08:18,manual_closing_edit,"range A -315/-275, B +210/+245 | bestfightodds"
+8353b491afa7bc32,2026-12-27T00:14:25,manual_review,done
+9763e27bf80abe42,2026-12-27T00:15:29,manual_review,done
+24bcade0007c2246,2026-12-27T00:22:49,manual_closing_edit,"range A -170/+150, B -190/+145 | bestfightodds"
+81c22cfa22002ea4,2026-12-27T00:23:40,manual_review,done
+636b01ee49925e49,2026-12-27T00:25:48,manual_closing_edit,"range A +140/+375, B -667/-165 | bestfightodds"
