@@ -97,9 +97,10 @@ def compare_blocks(four, monotone_study, method_models):
     for table in (trees,methods,joint):
         if not four.index.equals(table.index) or not four.index.is_unique:
             raise ValueError('Recheck the prediction dates and bout IDs.')
-    np.testing.assert_allclose(trees['Open + close'],methods['Open + close'],atol=1e-8,rtol=0)
-    np.testing.assert_allclose(joint.sum(axis=1),1,atol=1e-8,rtol=0)
-    combined = pd.concat([four,trees,methods.drop(columns='Open + close')],axis=1)
+    np.testing.assert_allclose(trees['Hybrid V1'], four['Hybrid V1'], atol=1e-8, rtol=0)
+    np.testing.assert_allclose(joint.sum(axis=1), 1, atol=1e-8, rtol=0)
+    combined = pd.concat([four, trees.drop(columns='Hybrid V1'),
+                          methods.drop(columns='Hybrid V1')], axis=1)
     combined.attrs['schedule'] = 'event'
     return combined,joint
 
